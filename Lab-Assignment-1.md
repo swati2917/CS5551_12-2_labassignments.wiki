@@ -33,4 +33,4 @@ ISSUES MENTIONED WITH THE RESPECTIVE BOARD.
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/zenhub_3.JPG)
 
 CREATELY:
-https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/creately.JPG
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/creately.JPG)
