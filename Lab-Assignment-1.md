@@ -29,4 +29,4 @@ ZENHUB:
 BOARDS CREATED FOR ZENHUB
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/zenhub_1.JPG)
 
-![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/zenhub_1.JPG)
+ISSUES MENTIONED WITH THE RESPECTIVE BOARD.
