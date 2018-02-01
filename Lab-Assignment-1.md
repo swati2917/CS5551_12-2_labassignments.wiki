@@ -34,3 +34,7 @@ ISSUES MENTIONED WITH THE RESPECTIVE BOARD.
 
 CREATELY:
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/creately.JPG)
+
+
+WIKI
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/wiki.JPG)
