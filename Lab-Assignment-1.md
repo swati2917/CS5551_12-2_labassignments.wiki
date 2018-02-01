@@ -20,5 +20,5 @@ GITHUB:
 Directories created for GitHub
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/github.JPG)
 
-https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/github_2.JPG
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/github_2.JPG)
 
