@@ -12,6 +12,6 @@ Android Studio - Hello World
 To create a Hello World app, first open Android Studio 
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/helloworld_1.JPG)
 
-To run it you will either need to create an emulator using Android Studio or attach your Android based phone to your computer like I did 
+To run it you will either need to create an emulator using Android Studio or attach your Android based phone to your computer. I use apple so i used emulator 
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/documentation/helloworld_2.JPG)
 
