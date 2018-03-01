@@ -18,3 +18,6 @@ PROCEDURE:
 
 Implementation
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/Lab%203/documentation/3.JPG)
+
+Adding Facebook app id
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/Lab%203/documentation/4.JPG)
