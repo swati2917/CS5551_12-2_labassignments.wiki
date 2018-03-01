@@ -9,3 +9,8 @@ Create an Android app that has
  3. home page
 4. that uses an Android feature and a knowledge service. 
 The app also makes use of Firebase for OAuth services for login, and for real-time storage.
+
+
+PROCEDURE:
+
+1. FIRST WE CREATE AN ANDROID APPLICATION
