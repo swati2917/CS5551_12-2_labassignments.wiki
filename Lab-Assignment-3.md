@@ -15,3 +15,6 @@ PROCEDURE:
 
 1. FIRST WE CREATE AN ANDROID APPLICATION
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/Lab%203/documentation/2.JPG)
+
+Implementation
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/Lab%203/documentation/3.JPG)
