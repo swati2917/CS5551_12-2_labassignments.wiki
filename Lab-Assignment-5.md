@@ -46,7 +46,9 @@ Email: sthfp@mail.umkc.edu
 
 
 
-Objective
+OBJECTIVE:
+
+
 Create a MEAN Stack application using NodeJS, MongoDB, and Heroku, with a login and register page, a home page, and a NPM module that is relevant to our project.
 
 
@@ -55,26 +57,28 @@ Create a MEAN Stack application using NodeJS, MongoDB, and Heroku, with a login 
 
 
 
-Features
-NodeJS application set up in a client/server model
+FEATURES:
+
+
+* NodeJS application set up in a client/server model
 
 
 
 
-MongoDB connected to NodeJS
-
-
-
-
-
-Heroku cloud deployment of application
-
+* MongoDB connected to NodeJS
 
 
 
 
 
-NPM module associated with -  our code uses the node module to save the user's data into text file 
+*  deployment of application
+
+
+
+
+
+
+* NPM module associated with -  our code uses the node module to save the user's data into text file 
 
 
 
