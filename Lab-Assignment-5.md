@@ -112,6 +112,23 @@ Create an account in Mlab through https://mlab.com. mLab is the largest cloud Mo
 
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/lab%205/Documentation/mlab.png)
 
+
+
+
+Once the whole code is ready, make sure to install mongodb,assert, bodyparser, cors, express in your directory from the Terminal using the following commands:
+
+
+
+
+
+
+*npm install mongodb
+*npm install assert
+*npm install body-parser --save
+*npm install cors
+*npm install express --save
+*Run the icp9mongo.js using "node icp9mongo.js" command The terminal output is shown as follows: 
+
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/lab%205/Documentation/terminal1.png)
 
 
