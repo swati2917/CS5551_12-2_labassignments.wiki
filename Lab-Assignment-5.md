@@ -52,6 +52,21 @@ OBJECTIVE:
 Create a MEAN Stack application using NodeJS, MongoDB, and Heroku, with a login and register page, a home page, and a NPM module that is relevant to our project.
 
 
+*Create a new collection (database table) in your Mlab account and add a user
+
+
+*Create a document and insert in to the databaseThe document should have fields as User ID, First Name, Last Name, Mobile Number and City
+
+
+
+
+
+
+
+*Perform a search on the database using the phone number and display the results
+
+
+
 
 
 
@@ -81,6 +96,23 @@ FEATURES:
 * NPM module associated with -  our code uses the node module to save the user's data into text file 
 
 
+
+
+
+
+
+PROCEDURE:
+
+
+
+
+Create an account in Mlab through https://mlab.com. mLab is the largest cloud MongoDB service in the world, hosting over a half million deployments on AWS, Azure, and Google. It hosts MongoDB databases.
+
+
+
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/lab%205/Documentation/mlab.png)
+
+![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/lab%205/Documentation/terminal1.png)
 
 
 ![](https://github.com/swati2917/CS5551_12-2_labassignments/blob/master/lab%205/Documentation/WhatsApp%20Image%202018-04-02%20at%209.57.24%20PM.jpeg)
