@@ -24,7 +24,7 @@ Technical Partner: Samhitha Tummanapalli
 Class ID: 45
 
 
-Email: shtfp@mail.umkc.edu
+Email: sthfp@mail.umkc.edu
 
 
 
