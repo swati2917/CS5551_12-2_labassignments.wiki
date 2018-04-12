@@ -33,6 +33,7 @@ Professor: YugYung Lee
 
 
 
+[PROJECT DEMO VIDEO](https://drive.google.com/file/d/1mjBXIoEtZ61m18saqVvBMDpswrqPZLjJ/view?usp=sharing)
 
 
-OBJECTIVE
+
